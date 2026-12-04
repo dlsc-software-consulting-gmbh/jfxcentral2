@@ -1,3 +1,5 @@
+![jfxcentral2 banner](banner.png)
+
 # JFXCentral 2
 
 This repository contains the codebase used for the desktop AND the web AND the mobile version.
