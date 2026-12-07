@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a problem with JFXCentral 2.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: Before submitting, check whether this issue has already been reported.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the steps needed to reproduce the problem.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: JFXCentral 2 version
+      placeholder: "For example, 1.0-SNAPSHOT"
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Desktop
+        - Browser
+        - Android
+        - iOS
+        - Other
+    validations:
+      required: true

@@ -7,9 +7,30 @@
     <groupId>com.dlsc.jfxcentral2</groupId>
     <artifactId>jfxcentral2</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>jfxcentral2</name>
+    <name>JFXCentral 2</name>
+    <description>JavaFX application for desktop, browser, and mobile platforms.</description>
+    <url>https://github.com/dlsc-software-consulting-gmbh/jfxcentral2</url>
 
     <packaging>pom</packaging>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <scm>
+        <connection>scm:git:https://github.com/dlsc-software-consulting-gmbh/jfxcentral2.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/dlsc-software-consulting-gmbh/jfxcentral2.git</developerConnection>
+        <url>https://github.com/dlsc-software-consulting-gmbh/jfxcentral2</url>
+    </scm>
+
+    <issueManagement>
+        <system>GitHub</system>
+        <url>https://github.com/dlsc-software-consulting-gmbh/jfxcentral2/issues</url>
+    </issueManagement>
 
     <parent>
         <groupId>com.dlsc</groupId>
