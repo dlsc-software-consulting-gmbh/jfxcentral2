@@ -1,39 +1,78 @@
 # JFXCentral 2
 
-This repository contains the codebase used for the desktop AND the web AND the mobile version.
+JFXCentral 2 is a JavaFX application for exploring the JavaFX ecosystem. This
+repository contains the application and its reusable components for desktop,
+browser, and mobile targets.
 
-## Running the application
+![JFXCentral 2 screenshot](jfxcentral.jpg)
 
-- Desktop app via IDE: to launch the app as a desktop app simply run the `JFXCentral2App` class.
-- Desktop app via Maven: run `javafx:run` inside the "app" module.
-- Web app via Maven: run `jpro:run` inside the "app" module. Make sure to run `install` first.
-- Mobile app via Maven: run `install`, `gluonfx:build`, `gluonfx:package` `gluonfx:install`
+## Project modules
 
-## Technical vs. Content Issues
+| Module | Purpose |
+| --- | --- |
+| `app` | Main application, pages, and desktop/browser/mobile entry points |
+| `components` | Reusable JavaFX UI components |
+| `sampler` | Component showcase |
+| `mobile` | Mobile-specific application code |
+| `iconfont` | Icon font resources |
 
-If you do encounter any technical issues, then please [create a ticket in this repository](https://github.com/dlsc-software-consulting-gmbh/jfxcentral2/issues). If the issue is 
-related to content then please create the ticket in the issue tracker of the [jfxcentral-data](https://github.com/dlsc-software-consulting-gmbh/jfxcentral-data/issues) repository.
+## Requirements
 
-![Screenshot](jfxcentral.jpg)
+- JDK 25
 
-## Building
+The project includes the Maven Wrapper, so a separate Maven installation is
+not required.
 
-### Native App on Linux (Android)
+## Build and test
 
-Download Gluon GraalVM from https://github.com/gluonhq/graal/releases and unzip. Then follow these steps:
+Build the project and run the checks used by CI:
 
-```
-sudo apt-get update
-sudo apt install libasound2-dev libavcodec-dev libavformat-dev libavutil-dev libgl-dev libgtk-3-dev libpango1.0-dev libxtst-dev
-export JAVA_HOME=~/Downloads/graalvm-java23-linux-amd64-gluon-23+25.1-dev/
-export GRAALVM_HOME=~/Downloads/graalvm-java23-linux-amd64-gluon-23+25.1-dev/
-
-# Build for Linux
-./mvnw -DconsoleProcessLog=true -pl app gluonfx:build gluonfx:package
-
-# Build for Android
-./mvnw -DconsoleProcessLog=true -pl app -Pandroid gluonfx:build gluonfx:package
+```bash
+./mvnw -B verify
 ```
 
+Run the component module's tests:
 
+```bash
+./mvnw -pl components test
+```
 
+## Run the application
+
+Run the desktop application from the IDE by launching `JFXCentral2App`, or use
+the JavaFX Maven plugin:
+
+```bash
+./mvnw -pl app javafx:run
+```
+
+To run the browser version locally, install the project modules first and then
+start the JPro application:
+
+```bash
+./mvnw install
+./mvnw -pl app jpro:run
+```
+
+## Mobile builds
+
+Mobile builds use GluonFX and require the appropriate Gluon GraalVM and
+platform-specific SDKs. For example, build an Android package with:
+
+```bash
+./mvnw -pl app -Pandroid gluonfx:build gluonfx:package
+```
+
+For iOS, use the `ios` profile and configure the required Apple development
+tools and signing credentials:
+
+```bash
+./mvnw -pl app -Pios gluonfx:build gluonfx:package
+```
+
+## Reporting issues
+
+- Report application or technical issues in the
+  [JFXCentral 2 issue tracker](https://github.com/dlsc-software-consulting-gmbh/jfxcentral2/issues).
+- Report data or content issues in the
+  [jfxcentral-data issue tracker](https://github.com/dlsc-software-consulting-gmbh/jfxcentral-data/issues).
