@@ -6,6 +6,11 @@ browser, and mobile targets.
 
 ![JFXCentral 2 screenshot](jfxcentral.jpg)
 
+## Project status
+
+The current Maven project version is `1.0-SNAPSHOT`. The build is configured
+for JDK 25 and includes desktop, browser, Android, and iOS targets.
+
 ## Project modules
 
 | Module | Purpose |
@@ -76,3 +81,22 @@ tools and signing credentials:
   [JFXCentral 2 issue tracker](https://github.com/dlsc-software-consulting-gmbh/jfxcentral2/issues).
 - Report data or content issues in the
   [jfxcentral-data issue tracker](https://github.com/dlsc-software-consulting-gmbh/jfxcentral-data/issues).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and pull request
+guidelines. Please read the [Code of Conduct](CODE_OF_CONDUCT.md) before
+participating.
+
+## Security
+
+Please report security vulnerabilities privately. See [SECURITY.md](SECURITY.md)
+for reporting instructions.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for notable project changes.
+
+## License
+
+JFXCentral 2 is licensed under the [Apache License, Version 2.0](LICENSE).

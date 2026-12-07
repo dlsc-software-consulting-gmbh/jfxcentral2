@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report data or content issues
+    url: https://github.com/dlsc-software-consulting-gmbh/jfxcentral-data/issues
+    about: Use the jfxcentral-data issue tracker for content and data corrections.
